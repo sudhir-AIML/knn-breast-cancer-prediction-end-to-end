@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.ipynb_checkpoints/
+models/*.pkl
+train_log.txt
+test_output.txt
+.DS_Store
